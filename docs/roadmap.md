@@ -236,7 +236,7 @@ registers a domain.
 ## Verification required for every slice
 
 ```bash
-docker run --rm -v "$PWD:/app" -w /app golang:1.25 go test ./...
+docker run --rm -v "$PWD:/app" -w /app golang:1.26 go test ./...
 sh -n scripts/install.sh
 ```
 
