@@ -76,7 +76,7 @@ func (client *Client) httpClient() *http.Client {
 	client.once.Do(func() {
 		transport := http.DefaultTransport.(*http.Transport).Clone()
 		if client.InsecureTLS {
-			transport.TLSClientConfig = &tls.Config{InsecureSkipVerify: true} //nolint:gosec // loopback only
+			transport.TLSClientConfig = &tls.Config{InsecureSkipVerify: true, MinVersion: tls.VersionTLS12} //nolint:gosec // loopback only
 		}
 		client.built = &http.Client{Timeout: 30 * time.Second, Transport: transport}
 	})

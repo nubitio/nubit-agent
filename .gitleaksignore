@@ -1,0 +1,6 @@
+# Hallazgos de gitleaks revisados y aceptados (SGSI POL-003). Una entrada por huella,
+# agrupadas por motivo. No añadir una huella sin revisar el hallazgo y anotar el motivo.
+
+# Dato de prueba: contraseñas, tokens y claves ficticias usadas por las pruebas automáticas.
+6dd1bd0253b8e1024984130a93dd85b2c2db2b46:internal/enrollment/client_test.go:generic-api-key:148
+6dd1bd0253b8e1024984130a93dd85b2c2db2b46:internal/enrollment/client_test.go:generic-api-key:260
